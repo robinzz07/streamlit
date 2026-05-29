@@ -1,0 +1,801 @@
+work_year,job_title,experience_level,employment_type,company_location,company_size,remote_ratio,years_experience,salary_usd
+2023,QA Engineer,Junior,Full-time,AR,S,100,0,24038
+2022,Data Scientist,Junior,Full-time,AR,L,100,3,49402
+2025,Data Engineer,Junior,Full-time,GB,S,50,0,113692
+2022,Cybersecurity Analyst,Senior,Full-time,NL,S,50,9,163839
+2022,Data Analyst,Senior,Full-time,CA,S,0,9,83168
+2023,QA Engineer,Senior,Full-time,AR,L,100,12,56498
+2024,Backend Developer,Mid,Contract,MX,L,100,5,64404
+2023,Data Scientist,Senior,Contract,AU,L,50,10,132096
+2024,Frontend Developer,Mid,Full-time,BR,L,50,4,65179
+2023,Frontend Developer,Junior,Full-time,MX,M,100,0,32145
+2022,Frontend Developer,Senior,Full-time,ES,L,100,7,167855
+2024,Cloud Architect,Mid,Contract,GB,L,0,7,170199
+2022,Software Engineer,Senior,Full-time,FR,S,0,8,184240
+2022,DevOps Engineer,Junior,Contract,NL,S,0,3,46414
+2023,Backend Developer,Lead,Full-time,BR,L,100,17,134273
+2022,Machine Learning Engineer,Mid,Full-time,DE,L,0,3,77357
+2024,Data Scientist,Mid,Full-time,DE,M,100,4,60636
+2025,IT Support Specialist,Lead,Full-time,ES,L,50,17,70671
+2022,IT Support Specialist,Junior,Full-time,AR,M,0,1,52003
+2025,Frontend Developer,Mid,Full-time,ES,M,100,3,85408
+2023,Data Scientist,Junior,Full-time,FR,S,50,0,111928
+2025,Cloud Architect,Senior,Full-time,CA,S,0,7,257385
+2023,Data Analyst,Lead,Full-time,NL,S,0,20,184216
+2023,DevOps Engineer,Lead,Full-time,US,L,0,18,126837
+2024,Cybersecurity Analyst,Senior,Full-time,BR,S,100,9,102773
+2022,Data Scientist,Lead,Full-time,DE,L,50,13,247060
+2024,Cybersecurity Analyst,Senior,Full-time,MX,L,0,8,88584
+2024,Machine Learning Engineer,Junior,Full-time,DE,L,50,1,110701
+2024,Data Engineer,Junior,Full-time,IN,S,100,2,44531
+2022,Backend Developer,Lead,Contract,AR,S,100,18,177218
+2024,Software Engineer,Lead,Part-time,US,M,0,18,87765
+2023,Cloud Architect,Mid,Part-time,US,S,100,6,147397
+2025,Data Engineer,Mid,Part-time,FR,S,0,5,162590
+2024,DevOps Engineer,Junior,Full-time,ES,M,50,3,90615
+2024,Machine Learning Engineer,Senior,Full-time,AU,M,50,11,114722
+2024,Machine Learning Engineer,Lead,Full-time,BR,S,100,11,306904
+2022,QA Engineer,Senior,Full-time,CA,L,50,10,97040
+2025,Backend Developer,Mid,Full-time,GB,L,100,6,67487
+2024,Data Engineer,Senior,Full-time,FR,L,0,12,106558
+2023,Data Engineer,Senior,Full-time,DE,S,0,8,93158
+2023,Data Analyst,Junior,Full-time,BR,M,50,1,63011
+2025,Machine Learning Engineer,Lead,Full-time,DE,S,50,18,134290
+2025,Backend Developer,Senior,Full-time,NL,M,0,9,147454
+2025,QA Engineer,Senior,Full-time,CA,M,0,9,122862
+2025,Cybersecurity Analyst,Junior,Full-time,AR,S,0,3,39472
+2025,Frontend Developer,Lead,Full-time,AU,L,0,15,69830
+2025,Data Engineer,Lead,Full-time,AR,L,100,14,305170
+2025,Cloud Architect,Lead,Full-time,FR,S,100,19,131566
+2023,QA Engineer,Junior,Part-time,GB,S,50,3,26358
+2025,Cybersecurity Analyst,Senior,Full-time,ES,M,0,8,124461
+2023,Machine Learning Engineer,Junior,Full-time,US,L,0,1,97766
+2024,Machine Learning Engineer,Mid,Full-time,AU,L,100,4,124632
+2025,Data Analyst,Junior,Full-time,AR,S,0,1,51802
+2022,QA Engineer,Junior,Full-time,BR,L,50,0,65923
+2025,Data Scientist,Lead,Contract,MX,M,100,18,265589
+2025,QA Engineer,Senior,Full-time,AR,L,50,7,108562
+2025,Frontend Developer,Mid,Full-time,FR,M,0,4,99982
+2024,Cybersecurity Analyst,Senior,Full-time,NL,S,0,10,180858
+2025,DevOps Engineer,Lead,Full-time,ES,M,0,20,246767
+2024,Data Analyst,Senior,Full-time,AR,L,50,9,133786
+2024,Data Engineer,Mid,Full-time,NL,L,0,4,68939
+2024,Data Engineer,Senior,Full-time,GB,M,0,7,94909
+2025,Backend Developer,Senior,Full-time,US,L,50,10,212181
+2025,Software Engineer,Junior,Full-time,ES,M,50,0,58085
+2024,Data Scientist,Mid,Full-time,DE,S,100,7,71190
+2024,DevOps Engineer,Lead,Part-time,BR,M,100,11,208950
+2023,DevOps Engineer,Mid,Full-time,NL,S,0,6,90200
+2024,Frontend Developer,Senior,Full-time,FR,S,100,12,52672
+2023,QA Engineer,Mid,Full-time,CA,S,0,4,53735
+2024,IT Support Specialist,Senior,Full-time,CA,L,100,7,66192
+2024,Data Scientist,Lead,Full-time,DE,L,100,10,235505
+2024,Software Engineer,Lead,Full-time,AU,M,100,15,195182
+2023,Cloud Architect,Senior,Full-time,AR,M,50,7,230403
+2025,Machine Learning Engineer,Senior,Part-time,US,L,100,7,120949
+2025,Backend Developer,Senior,Full-time,DE,M,100,10,188473
+2023,Machine Learning Engineer,Junior,Full-time,CA,L,0,3,135134
+2025,Frontend Developer,Junior,Contract,CA,L,100,2,92994
+2023,DevOps Engineer,Lead,Contract,NL,L,0,15,194565
+2024,Backend Developer,Senior,Full-time,AU,L,50,11,57534
+2025,Cybersecurity Analyst,Senior,Full-time,IN,S,100,10,174597
+2025,Cloud Architect,Junior,Full-time,MX,L,0,3,116639
+2025,Data Analyst,Senior,Full-time,FR,S,100,12,67577
+2024,Machine Learning Engineer,Lead,Full-time,BR,L,0,15,305726
+2022,QA Engineer,Lead,Full-time,MX,M,0,20,153416
+2024,IT Support Specialist,Junior,Contract,US,M,0,2,33664
+2023,Software Engineer,Mid,Full-time,ES,L,50,6,109951
+2024,DevOps Engineer,Lead,Full-time,FR,M,100,15,218846
+2025,Data Analyst,Senior,Full-time,DE,M,50,10,128560
+2025,Cybersecurity Analyst,Senior,Full-time,AU,L,100,12,182215
+2023,Data Engineer,Mid,Full-time,AU,M,100,3,140387
+2024,Data Scientist,Senior,Full-time,ES,M,50,8,209829
+2024,Backend Developer,Senior,Full-time,CA,M,50,10,160185
+2025,Software Engineer,Mid,Contract,NL,M,0,3,139074
+2024,Machine Learning Engineer,Lead,Full-time,MX,M,0,19,187607
+2022,Backend Developer,Senior,Full-time,FR,L,50,8,163124
+2023,Data Scientist,Senior,Part-time,GB,M,50,10,142510
+2025,IT Support Specialist,Mid,Full-time,CA,S,100,4,52323
+2024,DevOps Engineer,Senior,Full-time,MX,M,0,8,101044
+2022,Frontend Developer,Junior,Full-time,IN,S,0,1,46617
+2023,Data Analyst,Mid,Full-time,AU,S,50,4,59457
+2023,Software Engineer,Junior,Full-time,DE,L,50,0,98990
+2022,Software Engineer,Lead,Full-time,IN,L,100,13,171963
+2022,Data Analyst,Junior,Full-time,FR,M,50,0,67149
+2022,Machine Learning Engineer,Junior,Full-time,AU,L,100,2,71597
+2022,Data Engineer,Lead,Full-time,ES,L,100,13,204222
+2022,Cloud Architect,Senior,Full-time,IN,L,50,12,264350
+2025,Machine Learning Engineer,Junior,Full-time,AR,M,0,0,105784
+2025,Cybersecurity Analyst,Junior,Part-time,AR,S,50,2,66313
+2023,Backend Developer,Mid,Full-time,IN,L,50,5,66277
+2024,Cloud Architect,Junior,Full-time,CA,M,50,0,88978
+2022,QA Engineer,Lead,Full-time,NL,S,50,12,54960
+2022,Cybersecurity Analyst,Senior,Part-time,GB,S,100,9,187598
+2025,QA Engineer,Lead,Full-time,NL,S,50,20,110548
+2022,QA Engineer,Lead,Full-time,AU,S,0,12,117032
+2025,Data Engineer,Senior,Full-time,GB,S,50,11,118490
+2022,Cybersecurity Analyst,Junior,Full-time,FR,S,50,3,73430
+2024,Cloud Architect,Senior,Full-time,AU,M,100,10,140445
+2022,DevOps Engineer,Lead,Full-time,CA,L,50,11,216237
+2024,Backend Developer,Junior,Full-time,MX,S,0,0,80229
+2022,Software Engineer,Mid,Full-time,MX,M,50,7,152180
+2022,Data Analyst,Senior,Full-time,MX,M,50,11,93783
+2024,Data Engineer,Lead,Full-time,ES,L,0,18,165780
+2023,IT Support Specialist,Junior,Full-time,FR,L,0,0,40616
+2022,IT Support Specialist,Junior,Full-time,FR,M,100,1,40918
+2022,Cloud Architect,Lead,Full-time,MX,M,0,20,288600
+2023,Cloud Architect,Senior,Full-time,AU,L,0,12,205899
+2025,Cloud Architect,Mid,Full-time,IN,S,100,6,90123
+2023,Data Scientist,Senior,Full-time,FR,S,0,7,113101
+2023,Machine Learning Engineer,Junior,Full-time,GB,S,0,1,97663
+2025,Cybersecurity Analyst,Mid,Full-time,DE,M,50,5,105498
+2025,Frontend Developer,Lead,Contract,DE,L,0,17,133844
+2022,Cybersecurity Analyst,Junior,Full-time,GB,M,50,1,105224
+2025,Frontend Developer,Senior,Full-time,DE,M,0,7,54093
+2022,Machine Learning Engineer,Senior,Full-time,FR,L,0,11,208109
+2023,Machine Learning Engineer,Junior,Full-time,AR,L,100,3,59124
+2025,Data Engineer,Junior,Full-time,FR,L,100,0,36446
+2024,IT Support Specialist,Mid,Full-time,BR,S,100,7,41388
+2022,Backend Developer,Junior,Full-time,IN,M,100,0,72942
+2024,DevOps Engineer,Junior,Full-time,IN,L,50,1,110596
+2025,QA Engineer,Mid,Full-time,DE,S,0,5,77668
+2023,Cloud Architect,Lead,Full-time,US,L,50,16,210821
+2023,Cloud Architect,Lead,Full-time,FR,M,100,16,286865
+2023,Machine Learning Engineer,Lead,Full-time,IN,S,0,17,261620
+2024,Data Analyst,Lead,Full-time,AR,M,100,10,94515
+2023,Machine Learning Engineer,Lead,Contract,GB,L,100,11,179384
+2022,DevOps Engineer,Senior,Full-time,MX,M,50,7,135868
+2024,Software Engineer,Senior,Full-time,ES,S,100,11,126277
+2025,Backend Developer,Junior,Full-time,AU,M,100,3,58425
+2025,Machine Learning Engineer,Lead,Contract,MX,M,100,18,148423
+2023,Data Engineer,Senior,Full-time,NL,S,0,8,209879
+2025,Data Scientist,Senior,Full-time,NL,S,100,9,171754
+2025,IT Support Specialist,Lead,Full-time,ES,S,50,20,96225
+2023,Backend Developer,Senior,Full-time,GB,M,100,11,92189
+2023,Data Engineer,Mid,Full-time,NL,M,0,4,67890
+2022,Data Engineer,Mid,Full-time,GB,L,100,4,126765
+2022,IT Support Specialist,Senior,Full-time,MX,L,50,10,75110
+2024,QA Engineer,Junior,Full-time,CA,M,0,3,49207
+2025,IT Support Specialist,Junior,Full-time,IN,L,0,2,22875
+2022,Cloud Architect,Mid,Full-time,FR,S,50,4,171938
+2025,Data Scientist,Senior,Full-time,GB,M,100,8,148981
+2025,Backend Developer,Lead,Full-time,BR,L,50,15,204396
+2025,Data Scientist,Junior,Full-time,US,S,50,1,58673
+2023,Cloud Architect,Senior,Full-time,CA,S,50,9,114620
+2025,QA Engineer,Junior,Full-time,IN,L,50,1,30770
+2024,Cloud Architect,Junior,Full-time,NL,M,0,1,52139
+2024,Software Engineer,Lead,Full-time,NL,L,100,17,222789
+2025,Data Scientist,Senior,Full-time,AR,L,100,10,132255
+2025,QA Engineer,Mid,Full-time,MX,L,100,4,70541
+2024,Data Scientist,Junior,Full-time,BR,L,0,3,44335
+2024,IT Support Specialist,Junior,Contract,FR,L,50,2,22379
+2024,Cybersecurity Analyst,Senior,Full-time,DE,S,50,9,199823
+2024,IT Support Specialist,Mid,Full-time,AR,M,50,7,52926
+2023,Cloud Architect,Lead,Full-time,CA,L,0,14,310630
+2024,IT Support Specialist,Lead,Contract,AR,M,0,19,58208
+2023,DevOps Engineer,Mid,Full-time,US,S,50,6,60474
+2023,Software Engineer,Junior,Full-time,FR,M,100,1,89835
+2023,QA Engineer,Junior,Full-time,AR,S,0,3,68426
+2022,Frontend Developer,Mid,Full-time,AU,S,50,6,81634
+2025,Backend Developer,Lead,Full-time,ES,M,0,12,112724
+2023,Data Scientist,Senior,Full-time,MX,M,50,10,202644
+2024,Machine Learning Engineer,Mid,Contract,US,M,50,6,171760
+2023,Data Engineer,Junior,Full-time,ES,M,50,1,61250
+2024,IT Support Specialist,Senior,Full-time,DE,S,0,10,44052
+2025,Cybersecurity Analyst,Lead,Full-time,MX,S,0,18,236305
+2022,IT Support Specialist,Senior,Full-time,NL,L,0,9,42874
+2025,Frontend Developer,Junior,Full-time,NL,M,0,3,46779
+2024,Frontend Developer,Junior,Full-time,BR,M,0,1,76950
+2022,Cloud Architect,Senior,Contract,ES,M,0,8,125683
+2025,QA Engineer,Lead,Full-time,BR,M,0,12,106460
+2023,Backend Developer,Lead,Full-time,US,M,50,13,176338
+2023,DevOps Engineer,Lead,Contract,AR,S,0,13,152205
+2025,DevOps Engineer,Junior,Full-time,AR,S,0,0,46402
+2024,Backend Developer,Mid,Full-time,AR,L,50,4,46188
+2022,QA Engineer,Mid,Full-time,AU,L,0,7,55682
+2025,Cybersecurity Analyst,Lead,Full-time,CA,M,0,14,184436
+2025,IT Support Specialist,Mid,Contract,NL,L,0,4,59079
+2022,Cybersecurity Analyst,Junior,Full-time,DE,S,50,3,78567
+2023,Machine Learning Engineer,Mid,Full-time,IN,M,0,4,174977
+2023,IT Support Specialist,Lead,Full-time,DE,L,50,18,69188
+2025,QA Engineer,Senior,Full-time,AR,M,50,9,67863
+2024,Data Scientist,Mid,Full-time,AU,L,100,5,133127
+2023,Cybersecurity Analyst,Mid,Full-time,MX,L,50,6,95682
+2024,IT Support Specialist,Lead,Full-time,AR,L,50,10,83598
+2022,Backend Developer,Junior,Full-time,BR,S,100,1,41155
+2022,Data Scientist,Mid,Full-time,MX,L,50,3,112845
+2024,Backend Developer,Lead,Full-time,CA,S,100,11,66945
+2024,Backend Developer,Mid,Full-time,CA,M,0,6,69756
+2022,DevOps Engineer,Mid,Full-time,MX,S,0,6,95660
+2023,Frontend Developer,Junior,Full-time,BR,L,50,0,74825
+2022,DevOps Engineer,Lead,Full-time,CA,L,100,10,132556
+2025,DevOps Engineer,Mid,Contract,CA,S,100,7,164227
+2023,Backend Developer,Senior,Full-time,AR,L,0,7,140724
+2025,DevOps Engineer,Junior,Contract,IN,S,100,2,69647
+2025,Cybersecurity Analyst,Lead,Full-time,AU,M,0,12,158646
+2022,Cloud Architect,Mid,Full-time,CA,M,50,3,168551
+2025,Software Engineer,Lead,Full-time,ES,M,100,15,174604
+2022,Cloud Architect,Junior,Full-time,NL,S,100,1,102908
+2022,Data Engineer,Senior,Full-time,CA,M,50,9,119163
+2025,DevOps Engineer,Lead,Full-time,CA,S,50,15,229083
+2023,Frontend Developer,Senior,Full-time,AU,L,0,8,141314
+2025,Cybersecurity Analyst,Senior,Contract,DE,M,50,9,207928
+2022,Data Analyst,Mid,Contract,FR,L,0,5,57356
+2023,Cloud Architect,Lead,Full-time,GB,L,50,19,191582
+2025,Frontend Developer,Lead,Full-time,IN,L,100,20,183327
+2022,QA Engineer,Senior,Full-time,MX,L,100,10,60797
+2023,Data Scientist,Junior,Full-time,BR,M,100,1,52780
+2022,Machine Learning Engineer,Senior,Full-time,AR,S,50,10,173284
+2025,Backend Developer,Lead,Full-time,FR,M,0,11,151845
+2023,Data Scientist,Senior,Contract,AR,S,100,8,168685
+2025,Backend Developer,Lead,Full-time,GB,L,100,19,167026
+2022,DevOps Engineer,Lead,Full-time,DE,M,100,18,218558
+2022,Software Engineer,Senior,Full-time,FR,L,100,10,109942
+2025,Cloud Architect,Junior,Full-time,MX,L,50,0,111489
+2023,DevOps Engineer,Senior,Full-time,BR,L,0,8,86498
+2024,QA Engineer,Mid,Full-time,IN,M,100,5,62497
+2025,Software Engineer,Mid,Full-time,FR,M,100,6,146261
+2024,Data Analyst,Junior,Full-time,CA,S,50,3,40121
+2024,Data Analyst,Junior,Full-time,US,L,50,1,49852
+2024,DevOps Engineer,Senior,Part-time,ES,M,0,12,76857
+2023,IT Support Specialist,Senior,Full-time,DE,S,0,9,91842
+2024,Backend Developer,Mid,Full-time,CA,L,100,4,96640
+2023,Data Engineer,Mid,Full-time,IN,S,100,6,156242
+2025,QA Engineer,Senior,Full-time,ES,M,100,10,99955
+2025,Cybersecurity Analyst,Junior,Full-time,AR,M,0,3,89214
+2024,Frontend Developer,Senior,Full-time,GB,L,50,7,119836
+2023,QA Engineer,Lead,Full-time,US,M,0,14,49172
+2023,Machine Learning Engineer,Senior,Full-time,MX,M,100,12,113185
+2022,IT Support Specialist,Junior,Full-time,DE,L,100,3,14729
+2022,Machine Learning Engineer,Lead,Full-time,ES,L,0,14,231530
+2023,Software Engineer,Lead,Full-time,MX,S,0,12,265181
+2023,Frontend Developer,Senior,Contract,AU,L,50,7,93118
+2024,Machine Learning Engineer,Lead,Full-time,DE,M,100,19,196024
+2024,Data Analyst,Senior,Full-time,AU,L,0,12,52174
+2025,DevOps Engineer,Lead,Full-time,ES,L,0,16,158703
+2023,Data Analyst,Lead,Full-time,ES,S,100,13,137266
+2024,Data Scientist,Junior,Full-time,NL,M,50,3,103864
+2022,Backend Developer,Mid,Full-time,DE,S,100,6,72169
+2023,QA Engineer,Junior,Full-time,ES,M,0,3,37859
+2023,Data Engineer,Mid,Full-time,GB,M,50,4,57491
+2022,IT Support Specialist,Senior,Full-time,BR,M,100,12,45496
+2024,QA Engineer,Junior,Full-time,AU,S,50,1,44364
+2022,QA Engineer,Junior,Full-time,US,S,0,3,34159
+2025,Software Engineer,Junior,Full-time,DE,M,100,2,86659
+2022,Cybersecurity Analyst,Junior,Full-time,NL,S,50,0,80618
+2024,Cybersecurity Analyst,Junior,Full-time,AU,M,100,1,81282
+2023,Frontend Developer,Mid,Full-time,BR,S,0,3,116248
+2024,QA Engineer,Lead,Full-time,NL,S,50,14,157893
+2025,Machine Learning Engineer,Junior,Full-time,IN,M,100,0,117843
+2022,Software Engineer,Lead,Full-time,GB,S,50,15,88735
+2023,Cybersecurity Analyst,Lead,Full-time,AU,S,0,17,126505
+2023,Cybersecurity Analyst,Lead,Full-time,FR,M,0,14,101642
+2024,IT Support Specialist,Junior,Full-time,AR,S,50,3,28016
+2022,Data Engineer,Senior,Contract,FR,L,100,10,249831
+2023,Software Engineer,Junior,Full-time,BR,M,100,0,26635
+2025,Machine Learning Engineer,Junior,Full-time,ES,M,0,0,42169
+2025,Data Analyst,Lead,Full-time,GB,M,0,17,142354
+2023,Software Engineer,Junior,Full-time,FR,M,100,3,88965
+2023,Cloud Architect,Mid,Full-time,NL,S,50,6,170879
+2022,Cybersecurity Analyst,Senior,Full-time,DE,S,50,11,125853
+2023,Data Analyst,Mid,Full-time,AR,S,0,5,47104
+2024,DevOps Engineer,Senior,Contract,US,L,100,11,236361
+2023,Data Analyst,Mid,Full-time,ES,S,0,3,97875
+2023,Data Scientist,Senior,Full-time,GB,M,0,11,166972
+2025,Machine Learning Engineer,Senior,Full-time,IN,M,50,12,232528
+2024,QA Engineer,Lead,Full-time,AU,S,50,12,120774
+2022,IT Support Specialist,Junior,Full-time,IN,L,0,0,41591
+2024,IT Support Specialist,Junior,Full-time,ES,L,100,2,25967
+2024,DevOps Engineer,Mid,Full-time,AR,S,0,6,129156
+2024,Software Engineer,Lead,Full-time,ES,M,100,11,199292
+2022,Data Scientist,Senior,Full-time,GB,M,0,7,65328
+2023,Data Analyst,Lead,Full-time,BR,S,0,13,58358
+2022,Cloud Architect,Senior,Full-time,AU,L,50,9,196154
+2025,Cloud Architect,Junior,Full-time,US,S,0,2,113970
+2024,Data Engineer,Lead,Full-time,NL,M,0,12,190690
+2024,Frontend Developer,Junior,Full-time,CA,L,0,1,49140
+2022,Cybersecurity Analyst,Lead,Full-time,NL,M,100,17,194057
+2022,Data Engineer,Junior,Full-time,NL,L,100,1,78599
+2022,Software Engineer,Mid,Full-time,MX,M,0,7,138402
+2025,IT Support Specialist,Junior,Full-time,CA,L,50,0,19334
+2022,Cloud Architect,Junior,Contract,AU,S,50,2,117223
+2022,QA Engineer,Lead,Full-time,BR,S,100,15,120723
+2024,IT Support Specialist,Mid,Part-time,US,M,50,5,27410
+2025,Machine Learning Engineer,Mid,Full-time,IN,M,100,7,70807
+2025,DevOps Engineer,Lead,Full-time,NL,M,0,18,149058
+2022,Cloud Architect,Mid,Full-time,DE,S,0,6,232295
+2025,IT Support Specialist,Mid,Full-time,MX,S,100,4,39638
+2025,Data Analyst,Lead,Full-time,IN,M,0,10,103260
+2023,Cloud Architect,Junior,Part-time,MX,S,100,1,87844
+2023,Backend Developer,Junior,Full-time,AU,S,0,2,82997
+2025,Data Engineer,Lead,Full-time,FR,M,100,10,184169
+2024,Backend Developer,Senior,Full-time,ES,M,0,12,171834
+2024,Data Engineer,Senior,Full-time,NL,S,0,12,202187
+2024,IT Support Specialist,Junior,Full-time,BR,M,50,0,46573
+2025,DevOps Engineer,Senior,Contract,MX,M,100,12,219250
+2024,Software Engineer,Senior,Full-time,NL,S,100,8,75218
+2024,DevOps Engineer,Senior,Full-time,AU,M,50,7,161434
+2022,Data Analyst,Junior,Part-time,BR,L,50,3,72196
+2025,DevOps Engineer,Senior,Full-time,AR,S,0,12,166384
+2023,Cybersecurity Analyst,Junior,Full-time,GB,L,0,3,30220
+2025,Cloud Architect,Lead,Full-time,US,L,0,18,300937
+2023,DevOps Engineer,Junior,Full-time,IN,M,0,0,87482
+2024,Data Engineer,Mid,Contract,FR,L,100,6,62549
+2023,Cybersecurity Analyst,Lead,Contract,BR,S,0,10,164703
+2022,Data Analyst,Mid,Full-time,MX,M,100,7,45757
+2025,Machine Learning Engineer,Junior,Full-time,ES,L,50,3,46034
+2022,QA Engineer,Junior,Full-time,CA,L,100,1,34994
+2022,IT Support Specialist,Junior,Full-time,AU,S,50,1,26340
+2023,Data Engineer,Mid,Full-time,FR,M,0,3,55132
+2022,Machine Learning Engineer,Lead,Full-time,ES,M,100,14,144139
+2022,Frontend Developer,Junior,Part-time,IN,L,50,3,37134
+2024,Data Scientist,Mid,Full-time,FR,L,50,5,140101
+2024,Machine Learning Engineer,Lead,Full-time,AR,M,50,10,208364
+2025,Software Engineer,Junior,Full-time,MX,M,0,3,74627
+2022,QA Engineer,Mid,Part-time,FR,S,0,5,69680
+2022,Backend Developer,Mid,Full-time,AR,S,50,6,145150
+2023,Data Analyst,Junior,Full-time,FR,M,0,0,23411
+2025,Cybersecurity Analyst,Senior,Full-time,DE,S,50,10,69857
+2025,Frontend Developer,Lead,Full-time,US,S,50,18,120787
+2024,Data Scientist,Junior,Part-time,NL,S,100,3,109462
+2025,DevOps Engineer,Lead,Full-time,IN,L,50,13,165335
+2024,Data Scientist,Senior,Full-time,IN,L,0,10,141941
+2023,IT Support Specialist,Lead,Full-time,BR,S,50,16,47518
+2025,Data Scientist,Junior,Full-time,NL,S,50,0,114926
+2023,Backend Developer,Lead,Full-time,GB,L,0,19,205959
+2025,Data Analyst,Senior,Contract,AR,S,50,9,150690
+2024,Software Engineer,Mid,Full-time,NL,M,100,4,98863
+2023,IT Support Specialist,Senior,Contract,MX,S,100,9,70621
+2025,Frontend Developer,Lead,Full-time,NL,S,0,20,173374
+2023,Data Scientist,Mid,Contract,MX,M,0,5,86996
+2023,Data Scientist,Senior,Full-time,NL,M,0,10,215166
+2024,Cloud Architect,Senior,Full-time,FR,S,100,11,106351
+2022,DevOps Engineer,Mid,Full-time,GB,L,100,6,89638
+2024,Data Engineer,Senior,Full-time,FR,L,0,9,85624
+2024,Data Scientist,Senior,Full-time,AR,M,100,11,167931
+2025,Backend Developer,Mid,Full-time,DE,S,100,5,99968
+2022,DevOps Engineer,Lead,Full-time,IN,M,0,15,232329
+2024,Cloud Architect,Junior,Full-time,NL,M,100,3,115513
+2022,QA Engineer,Mid,Full-time,NL,L,0,4,52443
+2025,DevOps Engineer,Lead,Full-time,ES,L,100,15,251130
+2024,Data Scientist,Junior,Full-time,AU,S,50,3,34916
+2022,Cloud Architect,Lead,Full-time,MX,L,100,11,235100
+2024,Cybersecurity Analyst,Junior,Full-time,CA,M,50,3,61408
+2024,Backend Developer,Mid,Contract,GB,M,100,3,65065
+2025,Software Engineer,Junior,Full-time,ES,M,0,2,28689
+2024,Backend Developer,Mid,Full-time,GB,L,100,7,59688
+2024,Backend Developer,Junior,Full-time,AR,L,50,2,59875
+2022,QA Engineer,Mid,Contract,IN,M,50,7,35506
+2024,IT Support Specialist,Mid,Contract,GB,S,50,4,61527
+2024,Cloud Architect,Senior,Part-time,FR,M,50,11,214658
+2023,Software Engineer,Junior,Part-time,DE,M,100,0,59909
+2025,QA Engineer,Junior,Full-time,DE,S,100,2,60930
+2024,QA Engineer,Mid,Full-time,NL,L,0,5,53872
+2023,QA Engineer,Mid,Full-time,GB,M,0,7,97638
+2025,Software Engineer,Lead,Full-time,CA,M,0,15,134647
+2022,Cloud Architect,Lead,Contract,IN,S,100,18,360327
+2024,Data Analyst,Mid,Full-time,ES,L,50,4,84402
+2022,Cybersecurity Analyst,Senior,Full-time,GB,M,0,11,162680
+2024,Data Engineer,Mid,Full-time,ES,L,0,5,64085
+2023,Frontend Developer,Lead,Full-time,BR,S,0,19,158369
+2023,Software Engineer,Mid,Full-time,CA,S,100,7,125965
+2025,Data Scientist,Senior,Part-time,GB,S,50,8,75124
+2024,QA Engineer,Senior,Contract,AU,L,0,10,62038
+2025,Machine Learning Engineer,Junior,Full-time,AU,S,0,3,58816
+2023,Backend Developer,Junior,Contract,NL,S,100,3,38730
+2025,Data Scientist,Lead,Full-time,BR,M,100,14,144814
+2025,Frontend Developer,Mid,Full-time,US,L,100,7,44643
+2024,Backend Developer,Junior,Full-time,ES,S,50,2,67869
+2025,Data Analyst,Senior,Full-time,BR,L,100,9,106260
+2024,Backend Developer,Lead,Full-time,BR,L,0,12,146771
+2024,Machine Learning Engineer,Mid,Full-time,AU,L,100,4,121646
+2025,Data Scientist,Junior,Full-time,CA,S,50,0,100218
+2023,Cloud Architect,Senior,Full-time,FR,S,0,7,135335
+2022,Backend Developer,Mid,Full-time,MX,S,0,5,115566
+2022,QA Engineer,Lead,Full-time,ES,S,100,15,100644
+2023,Cybersecurity Analyst,Senior,Full-time,BR,L,0,10,105501
+2022,Machine Learning Engineer,Junior,Full-time,CA,L,100,2,82427
+2025,Frontend Developer,Mid,Full-time,AU,S,50,5,90677
+2024,QA Engineer,Mid,Full-time,IN,L,100,5,79961
+2024,Machine Learning Engineer,Lead,Full-time,GB,M,50,14,264855
+2023,Software Engineer,Mid,Full-time,CA,S,0,4,114287
+2025,Software Engineer,Junior,Full-time,NL,S,50,2,44070
+2024,Data Analyst,Senior,Full-time,AU,S,0,11,124893
+2023,Backend Developer,Senior,Full-time,ES,L,100,12,146130
+2024,Data Scientist,Mid,Full-time,CA,S,100,4,99018
+2025,Data Analyst,Senior,Full-time,AR,M,50,10,103250
+2024,Data Analyst,Mid,Full-time,NL,M,50,4,66166
+2023,Frontend Developer,Junior,Contract,MX,L,100,2,40922
+2023,Backend Developer,Junior,Full-time,CA,M,100,0,60989
+2024,Data Engineer,Senior,Full-time,BR,S,50,11,138660
+2024,QA Engineer,Mid,Full-time,NL,M,100,3,103138
+2023,Data Engineer,Lead,Full-time,IN,M,100,12,253299
+2024,Cybersecurity Analyst,Mid,Full-time,AU,L,50,6,81361
+2022,Backend Developer,Lead,Full-time,DE,L,50,16,154126
+2025,Machine Learning Engineer,Junior,Full-time,US,M,100,0,50304
+2025,Software Engineer,Junior,Full-time,DE,L,50,3,99786
+2024,Software Engineer,Junior,Part-time,FR,L,50,3,33282
+2025,Software Engineer,Lead,Full-time,MX,L,50,13,226807
+2024,Machine Learning Engineer,Lead,Full-time,US,S,100,17,160711
+2025,Backend Developer,Junior,Full-time,BR,M,100,1,104576
+2023,DevOps Engineer,Lead,Full-time,AR,L,50,11,211849
+2024,Cloud Architect,Mid,Full-time,AR,L,50,4,224147
+2025,Software Engineer,Senior,Full-time,AU,M,0,8,80765
+2024,Backend Developer,Junior,Full-time,AR,M,100,0,53107
+2024,Data Scientist,Lead,Full-time,FR,M,50,12,123080
+2025,Data Scientist,Senior,Full-time,CA,M,0,10,204943
+2022,DevOps Engineer,Junior,Full-time,DE,M,50,2,54084
+2024,IT Support Specialist,Junior,Full-time,CA,S,50,0,41839
+2024,QA Engineer,Lead,Full-time,BR,S,0,17,78766
+2023,IT Support Specialist,Mid,Full-time,ES,L,100,3,50634
+2022,QA Engineer,Mid,Full-time,DE,M,100,6,78551
+2024,Data Scientist,Lead,Part-time,FR,L,50,17,168982
+2025,DevOps Engineer,Mid,Full-time,AU,L,0,7,119666
+2022,Data Engineer,Senior,Full-time,NL,M,100,11,165214
+2025,Data Analyst,Mid,Full-time,MX,M,100,7,77814
+2022,Cloud Architect,Senior,Full-time,GB,S,0,10,128019
+2025,Machine Learning Engineer,Junior,Full-time,NL,L,100,2,96383
+2023,Data Analyst,Junior,Full-time,ES,M,100,0,25143
+2022,Cybersecurity Analyst,Junior,Full-time,CA,S,0,0,83118
+2023,Backend Developer,Lead,Full-time,GB,L,100,19,107738
+2022,Cybersecurity Analyst,Lead,Full-time,GB,L,50,19,243057
+2024,Frontend Developer,Senior,Full-time,BR,L,50,8,110838
+2024,Backend Developer,Mid,Full-time,FR,M,50,3,99494
+2023,Data Scientist,Mid,Full-time,IN,S,100,7,76244
+2024,Data Analyst,Mid,Full-time,CA,M,100,4,38521
+2022,Machine Learning Engineer,Lead,Full-time,FR,S,50,14,248821
+2024,Data Scientist,Lead,Full-time,BR,M,0,20,102917
+2022,QA Engineer,Lead,Full-time,AU,S,50,20,55672
+2022,IT Support Specialist,Lead,Full-time,CA,M,0,17,94723
+2025,Data Analyst,Junior,Full-time,AR,S,0,3,55645
+2022,Cloud Architect,Mid,Full-time,BR,M,100,3,199454
+2024,Cloud Architect,Senior,Full-time,US,M,0,10,214000
+2023,Software Engineer,Lead,Full-time,IN,S,100,10,88221
+2022,DevOps Engineer,Mid,Full-time,ES,M,50,3,175821
+2024,IT Support Specialist,Mid,Full-time,AU,L,0,6,36650
+2024,Backend Developer,Junior,Full-time,AR,L,50,0,49804
+2024,Machine Learning Engineer,Lead,Part-time,US,M,100,18,232903
+2022,IT Support Specialist,Junior,Full-time,NL,M,100,0,30503
+2023,Data Engineer,Senior,Full-time,MX,M,50,11,156843
+2022,Data Scientist,Senior,Contract,CA,S,0,12,150479
+2023,Machine Learning Engineer,Lead,Full-time,AU,S,50,17,238892
+2023,Backend Developer,Mid,Part-time,CA,L,100,6,73461
+2022,Data Analyst,Mid,Full-time,GB,L,0,6,65666
+2022,Frontend Developer,Senior,Full-time,US,L,100,11,84170
+2024,DevOps Engineer,Mid,Full-time,FR,S,100,5,86032
+2023,Frontend Developer,Lead,Full-time,US,M,50,11,84817
+2024,Software Engineer,Lead,Part-time,DE,M,50,16,210114
+2022,IT Support Specialist,Senior,Full-time,FR,M,0,11,70504
+2022,IT Support Specialist,Junior,Full-time,FR,M,50,2,40855
+2023,Data Engineer,Junior,Full-time,MX,M,0,0,99736
+2022,Software Engineer,Lead,Full-time,AU,L,0,15,157085
+2025,IT Support Specialist,Mid,Full-time,ES,L,100,7,27772
+2024,Cloud Architect,Lead,Full-time,MX,S,0,10,151322
+2025,Cloud Architect,Senior,Full-time,GB,S,0,11,229058
+2022,Data Scientist,Lead,Full-time,FR,S,0,17,208716
+2024,Machine Learning Engineer,Junior,Full-time,NL,S,0,1,68299
+2024,Cybersecurity Analyst,Junior,Full-time,ES,S,0,3,47586
+2024,Data Engineer,Mid,Contract,ES,M,50,6,117086
+2022,Backend Developer,Junior,Full-time,CA,M,100,3,57263
+2022,Data Analyst,Junior,Full-time,AR,L,100,2,32357
+2025,Data Engineer,Senior,Full-time,MX,M,50,8,95876
+2022,DevOps Engineer,Junior,Full-time,DE,L,50,3,41535
+2024,Backend Developer,Mid,Full-time,ES,M,50,3,46095
+2022,Cybersecurity Analyst,Senior,Full-time,DE,M,50,7,142136
+2024,Software Engineer,Lead,Full-time,BR,L,0,20,108451
+2024,Cybersecurity Analyst,Junior,Full-time,IN,S,0,2,50659
+2023,QA Engineer,Mid,Full-time,CA,L,50,5,70885
+2024,Frontend Developer,Mid,Full-time,CA,S,0,3,84790
+2023,Frontend Developer,Junior,Full-time,FR,L,100,2,77467
+2025,Backend Developer,Mid,Full-time,NL,S,0,3,74484
+2022,Machine Learning Engineer,Senior,Full-time,MX,L,50,9,182565
+2024,DevOps Engineer,Senior,Full-time,FR,L,0,8,101262
+2022,Machine Learning Engineer,Junior,Full-time,IN,L,50,2,133470
+2024,Data Analyst,Mid,Full-time,US,S,0,3,48138
+2025,Data Scientist,Junior,Full-time,CA,M,0,0,70485
+2025,Machine Learning Engineer,Lead,Full-time,DE,S,100,12,116772
+2022,IT Support Specialist,Senior,Full-time,ES,M,50,9,61403
+2022,Data Analyst,Mid,Full-time,MX,S,50,6,89404
+2025,DevOps Engineer,Mid,Full-time,IN,S,100,6,114480
+2022,Backend Developer,Mid,Full-time,AR,L,50,7,68932
+2025,Cybersecurity Analyst,Junior,Full-time,ES,L,100,3,66317
+2023,QA Engineer,Junior,Part-time,MX,S,0,1,24006
+2024,Cloud Architect,Lead,Full-time,MX,M,50,10,196178
+2022,Data Analyst,Lead,Full-time,NL,S,0,10,88405
+2024,DevOps Engineer,Lead,Full-time,BR,M,50,12,252949
+2023,DevOps Engineer,Lead,Full-time,MX,S,0,10,183458
+2023,Software Engineer,Lead,Full-time,MX,M,50,17,216570
+2025,Backend Developer,Lead,Full-time,GB,M,100,13,214824
+2024,IT Support Specialist,Senior,Full-time,US,L,50,11,77510
+2024,IT Support Specialist,Junior,Full-time,ES,L,100,0,23726
+2024,IT Support Specialist,Junior,Full-time,IN,L,0,3,46017
+2024,Data Analyst,Senior,Full-time,US,L,100,9,117852
+2022,QA Engineer,Lead,Full-time,CA,L,100,11,108748
+2023,Software Engineer,Junior,Full-time,CA,M,0,0,96859
+2023,IT Support Specialist,Mid,Full-time,AR,S,50,7,50883
+2023,Machine Learning Engineer,Mid,Full-time,BR,M,0,4,150820
+2022,IT Support Specialist,Senior,Full-time,FR,M,50,12,37951
+2025,DevOps Engineer,Lead,Full-time,NL,M,0,20,255431
+2024,Cybersecurity Analyst,Junior,Contract,BR,L,100,2,43294
+2025,Machine Learning Engineer,Senior,Full-time,AR,S,100,9,206146
+2022,IT Support Specialist,Mid,Full-time,US,M,0,6,44099
+2022,IT Support Specialist,Senior,Full-time,US,L,100,12,51122
+2023,IT Support Specialist,Junior,Full-time,MX,L,0,0,21572
+2024,Frontend Developer,Junior,Full-time,AR,L,50,2,84218
+2022,Data Scientist,Lead,Full-time,CA,S,50,19,160340
+2025,Cloud Architect,Mid,Full-time,MX,S,50,3,184484
+2025,Machine Learning Engineer,Senior,Full-time,MX,S,0,8,222142
+2025,Cloud Architect,Junior,Full-time,BR,L,0,1,154613
+2025,Machine Learning Engineer,Senior,Full-time,MX,S,50,10,147922
+2025,QA Engineer,Mid,Full-time,CA,L,50,5,43179
+2022,QA Engineer,Lead,Full-time,AR,L,0,18,125926
+2025,QA Engineer,Senior,Contract,US,S,50,12,90787
+2025,Cloud Architect,Junior,Contract,NL,S,100,1,96783
+2022,Frontend Developer,Junior,Full-time,MX,S,0,1,76322
+2022,Frontend Developer,Mid,Full-time,AU,L,0,4,103020
+2023,IT Support Specialist,Lead,Full-time,DE,S,100,11,68391
+2024,Data Engineer,Mid,Full-time,FR,S,100,4,147851
+2025,Data Analyst,Lead,Full-time,US,S,0,17,77872
+2024,IT Support Specialist,Mid,Full-time,BR,S,0,7,33229
+2022,Data Analyst,Junior,Full-time,DE,S,100,0,48000
+2023,Backend Developer,Mid,Full-time,DE,S,0,6,112366
+2024,QA Engineer,Junior,Full-time,CA,M,100,3,24915
+2025,Backend Developer,Mid,Full-time,ES,S,100,7,68759
+2022,Cloud Architect,Mid,Full-time,ES,S,100,4,148774
+2025,Machine Learning Engineer,Lead,Full-time,AU,M,0,17,228595
+2024,IT Support Specialist,Mid,Full-time,GB,S,100,5,62763
+2024,Frontend Developer,Lead,Full-time,CA,L,0,13,143955
+2023,Machine Learning Engineer,Lead,Full-time,FR,M,0,15,293111
+2022,Cloud Architect,Mid,Full-time,US,S,50,6,123057
+2022,Frontend Developer,Junior,Full-time,US,L,100,3,67583
+2022,Data Engineer,Mid,Full-time,CA,S,100,7,152785
+2025,Data Scientist,Lead,Full-time,IN,L,50,15,196553
+2024,Backend Developer,Junior,Full-time,AU,L,100,1,56978
+2024,IT Support Specialist,Junior,Part-time,ES,M,50,3,44331
+2022,Cybersecurity Analyst,Mid,Full-time,DE,S,50,7,131996
+2024,Frontend Developer,Mid,Full-time,BR,M,0,5,63264
+2024,Frontend Developer,Junior,Full-time,IN,L,100,0,72876
+2022,Machine Learning Engineer,Lead,Full-time,CA,S,100,13,277347
+2023,Backend Developer,Junior,Full-time,BR,M,100,0,56530
+2024,Data Scientist,Mid,Full-time,IN,L,100,6,175574
+2023,IT Support Specialist,Lead,Part-time,CA,S,50,14,86305
+2023,Data Scientist,Mid,Full-time,GB,L,100,4,88645
+2024,Software Engineer,Mid,Full-time,FR,M,50,4,66144
+2024,QA Engineer,Senior,Full-time,GB,L,50,10,129883
+2024,Software Engineer,Lead,Full-time,CA,M,50,17,130852
+2022,Cybersecurity Analyst,Junior,Full-time,NL,S,50,0,98433
+2023,Frontend Developer,Senior,Full-time,DE,M,0,11,64755
+2023,QA Engineer,Junior,Full-time,AU,L,100,0,67604
+2022,IT Support Specialist,Lead,Full-time,IN,M,50,17,78307
+2025,IT Support Specialist,Lead,Full-time,BR,S,100,14,84284
+2025,Frontend Developer,Senior,Full-time,BR,L,50,11,69279
+2025,IT Support Specialist,Mid,Full-time,FR,S,50,6,33182
+2024,DevOps Engineer,Junior,Full-time,MX,L,50,0,96900
+2024,Frontend Developer,Mid,Full-time,ES,L,100,7,36010
+2022,Cloud Architect,Senior,Full-time,AR,L,0,11,311858
+2023,Software Engineer,Senior,Full-time,US,M,50,7,157413
+2023,Data Engineer,Junior,Full-time,AU,S,100,2,76584
+2024,Data Engineer,Senior,Full-time,US,S,100,10,87634
+2023,Cybersecurity Analyst,Mid,Full-time,NL,L,100,6,52900
+2024,Machine Learning Engineer,Mid,Full-time,IN,S,50,4,159194
+2023,Data Scientist,Junior,Full-time,CA,S,0,1,48380
+2025,Machine Learning Engineer,Junior,Full-time,ES,S,100,0,111886
+2022,Data Scientist,Junior,Full-time,AU,S,100,1,63134
+2024,Data Scientist,Junior,Contract,IN,M,0,1,49854
+2023,Machine Learning Engineer,Junior,Contract,GB,L,0,0,83039
+2022,Cybersecurity Analyst,Mid,Full-time,IN,M,50,7,106439
+2023,Machine Learning Engineer,Senior,Full-time,IN,L,50,9,101325
+2024,Machine Learning Engineer,Lead,Full-time,FR,S,100,13,158924
+2023,Machine Learning Engineer,Lead,Full-time,MX,M,100,18,323874
+2025,QA Engineer,Junior,Full-time,ES,L,0,0,24770
+2025,DevOps Engineer,Lead,Full-time,CA,L,100,17,107658
+2024,QA Engineer,Lead,Full-time,FR,S,0,13,164423
+2022,QA Engineer,Mid,Full-time,FR,L,0,6,29547
+2022,Cybersecurity Analyst,Mid,Full-time,MX,L,50,4,86214
+2024,Frontend Developer,Lead,Full-time,NL,L,0,16,166031
+2022,Frontend Developer,Senior,Full-time,NL,L,50,10,119313
+2025,Data Engineer,Lead,Full-time,MX,L,100,12,207524
+2025,Backend Developer,Junior,Full-time,IN,M,50,0,63078
+2022,Software Engineer,Senior,Full-time,MX,M,50,9,132306
+2023,Cloud Architect,Senior,Full-time,CA,L,0,7,126469
+2025,Software Engineer,Junior,Full-time,BR,L,100,3,75970
+2025,Data Analyst,Junior,Full-time,ES,M,0,1,49761
+2024,QA Engineer,Senior,Contract,DE,M,100,8,60364
+2025,Data Engineer,Junior,Full-time,AU,L,0,0,69953
+2022,Machine Learning Engineer,Lead,Full-time,CA,L,50,13,179693
+2025,Cloud Architect,Lead,Full-time,NL,S,0,13,243964
+2025,QA Engineer,Lead,Contract,AR,L,0,12,91707
+2024,DevOps Engineer,Mid,Full-time,BR,M,0,6,158380
+2023,QA Engineer,Mid,Full-time,ES,S,0,4,50162
+2022,Frontend Developer,Lead,Full-time,CA,S,0,18,163011
+2022,Software Engineer,Junior,Full-time,ES,M,100,2,96310
+2023,QA Engineer,Junior,Full-time,AU,L,100,0,44530
+2023,Backend Developer,Senior,Full-time,IN,M,100,10,168056
+2024,Software Engineer,Junior,Full-time,CA,L,0,3,42021
+2024,Cybersecurity Analyst,Lead,Part-time,GB,M,50,20,189733
+2023,Data Analyst,Junior,Full-time,BR,M,100,2,27906
+2025,Frontend Developer,Lead,Contract,CA,M,0,12,69059
+2022,Frontend Developer,Senior,Full-time,ES,M,50,12,167515
+2022,Machine Learning Engineer,Mid,Full-time,AU,L,100,6,141457
+2023,Data Scientist,Mid,Full-time,DE,L,50,7,128979
+2023,Software Engineer,Mid,Full-time,MX,M,50,6,116122
+2024,Data Engineer,Mid,Full-time,DE,S,50,4,144771
+2023,Data Analyst,Mid,Contract,FR,S,50,3,37200
+2024,Cloud Architect,Senior,Full-time,AU,S,0,12,140899
+2024,Machine Learning Engineer,Mid,Full-time,FR,M,0,4,141218
+2023,Data Engineer,Mid,Full-time,CA,S,100,4,97184
+2023,QA Engineer,Lead,Part-time,AR,M,100,16,54651
+2022,IT Support Specialist,Senior,Full-time,DE,M,50,9,34644
+2024,Data Analyst,Lead,Full-time,NL,S,100,18,135500
+2024,Frontend Developer,Senior,Full-time,BR,S,50,7,125852
+2024,Frontend Developer,Senior,Contract,CA,L,50,8,130319
+2025,IT Support Specialist,Lead,Full-time,GB,S,0,14,56363
+2025,Software Engineer,Lead,Full-time,IN,L,100,11,153513
+2023,IT Support Specialist,Mid,Part-time,GB,S,100,7,29723
+2023,DevOps Engineer,Junior,Full-time,ES,S,50,0,90897
+2022,QA Engineer,Junior,Full-time,GB,S,0,3,38824
+2025,Data Engineer,Junior,Full-time,AR,L,100,1,72915
+2022,Data Engineer,Senior,Full-time,AU,M,0,8,195260
+2023,Cloud Architect,Junior,Full-time,BR,M,100,1,58730
+2022,Cloud Architect,Senior,Full-time,NL,S,50,10,144685
+2024,Data Analyst,Lead,Full-time,BR,L,50,15,77439
+2023,Frontend Developer,Mid,Contract,NL,L,100,5,128461
+2023,Machine Learning Engineer,Lead,Full-time,CA,S,100,10,150351
+2025,Backend Developer,Junior,Full-time,FR,L,100,2,34487
+2025,Machine Learning Engineer,Junior,Full-time,GB,M,0,0,53120
+2024,Cybersecurity Analyst,Lead,Full-time,GB,S,0,20,223504
+2025,Machine Learning Engineer,Lead,Full-time,GB,L,50,19,192264
+2024,IT Support Specialist,Lead,Full-time,AR,L,50,12,75020
+2023,Data Scientist,Mid,Part-time,DE,M,100,4,65872
+2025,Backend Developer,Mid,Full-time,BR,S,0,4,51964
+2023,Frontend Developer,Lead,Full-time,AU,M,0,20,71214
+2024,IT Support Specialist,Lead,Full-time,BR,M,100,10,93099
+2022,Backend Developer,Junior,Full-time,MX,M,50,0,71122
+2023,Cybersecurity Analyst,Lead,Full-time,DE,M,50,13,228875
+2024,Data Analyst,Senior,Full-time,BR,M,100,8,119362
+2025,DevOps Engineer,Senior,Full-time,DE,S,100,10,213921
+2022,Data Engineer,Mid,Full-time,CA,M,100,4,78408
+2023,Machine Learning Engineer,Senior,Full-time,DE,M,50,7,144862
+2022,Data Engineer,Mid,Full-time,FR,M,0,7,171452
+2022,Backend Developer,Junior,Part-time,IN,S,100,2,70351
+2024,IT Support Specialist,Junior,Full-time,ES,S,50,3,23866
+2024,Cybersecurity Analyst,Senior,Full-time,BR,M,100,11,142809
+2025,DevOps Engineer,Mid,Part-time,NL,L,50,6,156206
+2025,IT Support Specialist,Junior,Contract,GB,M,0,3,18991
+2024,Software Engineer,Junior,Full-time,MX,L,100,2,98413
+2023,Data Engineer,Mid,Part-time,AU,L,100,5,139926
+2024,DevOps Engineer,Senior,Full-time,AR,L,0,7,77707
+2023,Backend Developer,Senior,Full-time,NL,L,50,12,152175
+2024,Backend Developer,Junior,Full-time,NL,M,0,0,88350
+2023,Data Analyst,Junior,Full-time,AU,L,100,1,61621
+2023,QA Engineer,Mid,Full-time,NL,L,0,6,76386
+2022,IT Support Specialist,Lead,Full-time,GB,M,0,20,76682
+2025,Backend Developer,Lead,Part-time,AU,M,100,17,210518
+2023,IT Support Specialist,Lead,Full-time,FR,S,100,17,51992
+2022,Data Scientist,Mid,Full-time,BR,S,0,7,117365
+2024,Backend Developer,Mid,Full-time,FR,S,0,7,57022
+2025,Data Engineer,Senior,Full-time,NL,M,0,10,100968
+2025,Data Engineer,Lead,Full-time,AU,S,0,17,171830
+2025,Software Engineer,Senior,Full-time,BR,M,100,12,79623
+2022,QA Engineer,Junior,Full-time,AR,M,100,0,57167
+2025,Data Analyst,Junior,Full-time,US,S,100,1,65244
+2024,DevOps Engineer,Lead,Full-time,US,M,0,16,114425
+2022,Data Scientist,Senior,Contract,NL,S,50,9,128345
+2022,Software Engineer,Senior,Full-time,IN,S,0,10,139840
+2024,Cybersecurity Analyst,Mid,Full-time,ES,S,0,7,107954
+2024,Frontend Developer,Lead,Full-time,BR,S,50,13,82358
+2022,Data Scientist,Senior,Full-time,NL,L,0,10,187869
+2024,Machine Learning Engineer,Mid,Full-time,GB,S,100,7,179990
+2023,Data Scientist,Lead,Full-time,FR,M,100,20,275721
+2022,DevOps Engineer,Senior,Full-time,BR,L,0,9,73672
+2024,DevOps Engineer,Senior,Contract,AR,M,50,9,221776
+2023,Frontend Developer,Senior,Full-time,US,L,50,12,58582
+2022,Cloud Architect,Lead,Full-time,MX,M,100,19,304198
+2022,Cybersecurity Analyst,Lead,Full-time,IN,S,50,10,123054
+2024,Data Engineer,Senior,Full-time,DE,S,50,9,94409
+2025,IT Support Specialist,Mid,Full-time,CA,L,100,4,21321
+2022,QA Engineer,Mid,Full-time,AU,S,100,4,35895
+2022,IT Support Specialist,Senior,Contract,MX,L,100,10,92116
+2025,Data Engineer,Junior,Full-time,US,L,0,0,98844
+2024,Frontend Developer,Senior,Full-time,AU,S,100,7,49844
+2022,DevOps Engineer,Mid,Full-time,BR,S,100,5,91074
+2024,Frontend Developer,Mid,Full-time,DE,S,100,3,88283
+2022,Data Analyst,Junior,Full-time,AR,S,0,0,32991
+2022,Data Analyst,Lead,Full-time,CA,M,50,13,60764
+2025,Data Analyst,Junior,Part-time,AU,S,50,0,62348
+2022,Data Analyst,Mid,Full-time,DE,L,0,5,40873
+2022,IT Support Specialist,Lead,Full-time,CA,L,50,18,55834
+2024,Software Engineer,Mid,Full-time,US,L,100,3,99222
+2023,Backend Developer,Junior,Full-time,DE,S,50,1,67167
+2025,Data Analyst,Senior,Full-time,ES,M,0,7,109189
+2023,DevOps Engineer,Mid,Full-time,IN,L,50,6,117371
+2022,Cybersecurity Analyst,Junior,Full-time,FR,S,100,2,35784
+2024,DevOps Engineer,Senior,Full-time,IN,L,0,7,97340
+2023,Data Engineer,Junior,Full-time,ES,M,0,2,39357
+2025,Cybersecurity Analyst,Mid,Part-time,ES,S,0,4,127088
+2023,Cloud Architect,Senior,Contract,AU,L,0,9,225398
+2025,Data Scientist,Senior,Full-time,ES,M,100,11,207906
+2023,QA Engineer,Senior,Full-time,IN,L,100,10,90353
+2023,Data Analyst,Lead,Full-time,DE,M,0,19,56303
+2023,Software Engineer,Senior,Full-time,CA,M,100,11,106571
+2025,Frontend Developer,Senior,Full-time,FR,M,50,8,128816
+2022,DevOps Engineer,Senior,Full-time,NL,L,100,8,173154
+2023,Machine Learning Engineer,Junior,Full-time,MX,M,50,2,65080
+2024,Software Engineer,Senior,Full-time,BR,M,100,12,62891
+2023,Software Engineer,Lead,Full-time,NL,L,100,11,113572
+2025,Cybersecurity Analyst,Mid,Full-time,FR,L,0,4,107288
+2024,Data Engineer,Junior,Full-time,BR,M,100,3,87608
+2023,Data Analyst,Junior,Contract,IN,L,100,3,27081
+2024,Machine Learning Engineer,Lead,Full-time,FR,L,50,20,137996
+2025,Backend Developer,Mid,Full-time,DE,S,50,4,51127
+2022,QA Engineer,Junior,Full-time,BR,M,0,0,38272
+2023,Frontend Developer,Junior,Full-time,DE,M,50,3,68543
+2025,Data Engineer,Mid,Full-time,US,S,50,6,122876
+2025,Backend Developer,Senior,Full-time,US,L,0,9,182811
+2025,Cloud Architect,Mid,Full-time,MX,S,100,6,172059
+2024,DevOps Engineer,Mid,Full-time,ES,L,100,6,96244
+2024,Machine Learning Engineer,Senior,Full-time,GB,M,0,7,99132
+2025,QA Engineer,Lead,Part-time,BR,S,0,12,92147
+2022,Cybersecurity Analyst,Lead,Full-time,DE,L,50,12,182166
+2024,Software Engineer,Junior,Full-time,AR,M,0,0,77425
+2022,Software Engineer,Lead,Part-time,NL,S,50,20,139584
+2025,IT Support Specialist,Junior,Full-time,US,S,50,1,35737
+2022,DevOps Engineer,Junior,Full-time,DE,L,100,0,36669
+2022,Software Engineer,Mid,Full-time,IN,L,100,7,45947
+2022,Cloud Architect,Lead,Full-time,GB,S,50,13,165594
+2024,Frontend Developer,Mid,Full-time,IN,S,0,6,46467
+2023,Frontend Developer,Junior,Full-time,ES,L,50,3,80903
+2025,QA Engineer,Senior,Full-time,US,L,100,11,146604
+2022,IT Support Specialist,Mid,Full-time,AU,S,50,6,57569
+2024,Machine Learning Engineer,Junior,Full-time,BR,S,100,0,50794
+2022,Frontend Developer,Senior,Full-time,BR,L,50,12,71393
+2023,Cybersecurity Analyst,Mid,Full-time,AR,L,0,7,71378
+2022,Frontend Developer,Junior,Contract,US,L,0,1,34002
+2025,Data Analyst,Mid,Full-time,CA,S,100,4,62610
+2025,Data Analyst,Mid,Contract,DE,M,50,5,67729
+2025,Software Engineer,Lead,Full-time,FR,S,50,19,167292
+2024,Backend Developer,Mid,Full-time,CA,M,50,7,123810
+2023,Machine Learning Engineer,Senior,Full-time,DE,S,0,10,110110
+2022,Cloud Architect,Senior,Full-time,US,S,50,10,244291
+2024,IT Support Specialist,Senior,Full-time,MX,M,50,10,83549
+2023,Cybersecurity Analyst,Junior,Full-time,FR,L,0,2,99595
+2022,QA Engineer,Mid,Full-time,BR,M,100,7,28626
+2025,Software Engineer,Lead,Full-time,AR,M,100,19,133416
+2025,Cybersecurity Analyst,Mid,Full-time,US,S,50,3,83996
+2025,Backend Developer,Lead,Full-time,IN,S,100,12,211177
+2023,Backend Developer,Junior,Full-time,US,L,0,1,73703
+2022,QA Engineer,Junior,Full-time,BR,S,50,0,64431
+2022,DevOps Engineer,Lead,Full-time,CA,S,100,18,206281
+2024,Data Scientist,Lead,Contract,FR,M,100,20,217187
+2025,Cybersecurity Analyst,Senior,Full-time,US,M,50,10,116664
+2024,IT Support Specialist,Mid,Contract,DE,M,50,7,24877
+2024,DevOps Engineer,Junior,Full-time,IN,S,100,2,106581
+2024,Frontend Developer,Lead,Full-time,FR,L,100,19,215301
+2022,DevOps Engineer,Mid,Full-time,ES,M,100,4,132232
+2022,Frontend Developer,Mid,Full-time,AR,S,0,6,63746
+2022,IT Support Specialist,Senior,Full-time,NL,L,100,12,84771
+2025,DevOps Engineer,Junior,Full-time,NL,M,0,1,92750
+2023,Machine Learning Engineer,Junior,Full-time,ES,L,50,1,45980
+2023,IT Support Specialist,Junior,Full-time,BR,M,50,1,27150
+2025,Data Analyst,Mid,Full-time,CA,S,50,4,43918
+2022,Software Engineer,Junior,Full-time,AR,L,50,1,81291
+2023,Data Scientist,Senior,Full-time,DE,L,100,10,100756
+2024,Data Engineer,Mid,Full-time,FR,M,50,3,52705
+2025,Data Engineer,Mid,Full-time,IN,L,0,6,155851
+2024,Data Analyst,Mid,Part-time,DE,S,100,3,94422
+2025,Machine Learning Engineer,Mid,Full-time,GB,S,0,6,118714
+2023,Machine Learning Engineer,Senior,Full-time,BR,S,0,10,187459
+2022,Data Engineer,Mid,Full-time,MX,M,50,5,145089
+2023,Machine Learning Engineer,Junior,Full-time,AU,L,50,2,50806
+2023,Cloud Architect,Lead,Full-time,ES,L,100,10,304321
+2022,Cloud Architect,Lead,Full-time,DE,L,0,12,151874
+2022,Data Scientist,Lead,Full-time,DE,L,0,10,249409
+2023,Machine Learning Engineer,Junior,Full-time,MX,S,0,2,82785
+2024,QA Engineer,Lead,Full-time,IN,L,100,10,69527
+2023,DevOps Engineer,Junior,Contract,AU,L,0,2,48880
+2023,Cloud Architect,Junior,Full-time,ES,M,100,3,92450
+2023,Machine Learning Engineer,Senior,Full-time,AU,L,100,8,207511
+2023,Cloud Architect,Lead,Full-time,ES,L,0,20,148954
+2024,Machine Learning Engineer,Senior,Full-time,DE,M,0,8,239793
+2024,Machine Learning Engineer,Junior,Full-time,FR,S,100,2,56350
+2025,Data Engineer,Junior,Full-time,AR,L,100,3,35822
