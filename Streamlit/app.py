@@ -6,7 +6,7 @@ sector de Tecnología de la Información (TI).
 Permite cargar un dataset, realizar exploración inicial, análisis estadístico
 y visualización interactiva de la información.
 
-Autor: Robin
+Autor: Robin Zambrano - @robinzz94
 """
 
 import io
@@ -194,8 +194,10 @@ with tab3:
                 .rename(columns={"mean": "Media", "median": "Mediana", "count": "N"})
                 .sort_values("Media", ascending=False)
             )
-            st.dataframe(por_puesto.style.format({"Media": "${:,.0f}", "Mediana": "${:,.0f}"}),
-                         use_container_width=True)
+            por_puesto_fmt = por_puesto.copy()
+            por_puesto_fmt["Media"] = por_puesto_fmt["Media"].map("${:,.0f}".format)
+            por_puesto_fmt["Mediana"] = por_puesto_fmt["Mediana"].map("${:,.0f}".format)
+            st.dataframe(por_puesto_fmt, use_container_width=True)
 
         # Salario por nivel de experiencia
         if "nivel_experiencia" in df_filtrado.columns:
@@ -277,4 +279,4 @@ with tab4:
 
 # ----------------------------------------------------------------------------
 st.markdown("---")
-st.caption("Proyecto Final de Ciencia de Datos · Desarrollado con Streamlit · Dominio: Tecnología de la Información")
+st.caption("Proyecto Final de Paradigmas De Programación Para Inteligencia Artificial Y Análisis De Datos · Desarrollado con Streamlit · Dominio: Tecnología de la Información")
